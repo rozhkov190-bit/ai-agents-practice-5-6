@@ -1,0 +1,2 @@
+{"ts": "2026-11-10T10:05:13", "key": "ST-003", "model": "gpt-4o-mini", "tokens_in": 5200, "tokens_out": 900, "cost": 0.043, "tool": "opencode"}
+{"ts": "2026-11-10T10:07:05", "key": "ST-003", "model": "gpt-4o-mini", "tokens_in": 5600, "tokens_out": 300, "cost": 0.038, "tool": "opencode"}

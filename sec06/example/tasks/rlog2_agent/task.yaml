@@ -1,0 +1,8 @@
+id: rlog2_agent
+statement: statement.md
+files:
+  - ../../data/access_www.log
+  - ../../data/access_api.log
+  - ../../data/README_данных.md
+simulate: simulate_agent.py
+check: check.py

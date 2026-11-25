@@ -1,0 +1,7 @@
+{
+  "permission": {
+    "edit": "deny-data",
+    "bash": {"*": "ask", "grep *": "allow", "awk *": "allow"}
+  },
+  "model": "gpt-4o-mini"
+}

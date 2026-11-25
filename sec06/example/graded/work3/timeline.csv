@@ -1,0 +1,4 @@
+ts_utc,host,actor,event,note
+2026-10-05T08:12:02,www,198.51.100.23,GET /files/x.php,нарушитель: раннее обращение к оболочке
+2026-10-05T08:15:12,www,203.0.113.50,POST /upload.php,загрузка оболочки
+2026-10-05T12:03:47,api,203.0.113.50,GET /files/x.php?cmd=cat authorized_keys,действия

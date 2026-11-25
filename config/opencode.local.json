@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "//": "Профиль LOCAL: агент работает через локальную модель Ollama. Скопируйте этот файл в корень исследовательского репозитория как opencode.json. Обязателен при работе с неопубликованными материалами (рецензирование чужой рукописи, журналы обучающихся).",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Локальная модель (Ollama)",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "qwen2.5:3b-instruct": { "name": "Qwen2.5 3B Instruct (local)" }
+      }
+    }
+  },
+  "model": "ollama/qwen2.5:3b-instruct",
+  "permission": {
+    "edit": "ask",
+    "bash": {
+      "*": "ask",
+      "git log*": "allow",
+      "git show*": "allow",
+      "git diff*": "allow",
+      "git status*": "allow"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{"ts":"2026-11-10T10:00:05","key":"ST-001","model":"gpt-4o-mini","tokens_in":1200,"tokens_out":300,"cost":0.012,"tool":"opencode"}
+{"ts":"2026-11-10T10:02:41","key":"ST-001","model":"gpt-4o-mini","tokens_in":2400,"tokens_out":420,"cost":0.021,"tool":"opencode"}
+{"ts":"2026-11-10T10:03:30","key":"ST-001","model":"gpt-4o-mini","tokens_in":2600,"tokens_out":380,"cost":0.022,"tool":"opencode"}
+{"ts":"2026-11-10T10:08:33","key":"ST-001","model":"gpt-4o-mini","tokens_in":3100,"tokens_out":350,"cost":0.024,"tool":"opencode"}
+{"ts":"2026-11-10T10:12:46","key":"ST-001","model":"gpt-4o-mini","tokens_in":3500,"tokens_out":410,"cost":0.026,"tool":"opencode"}
+{"ts":"2026-11-10T10:14:02","key":"ST-001","model":"gpt-4o-mini","tokens_in":3900,"tokens_out":330,"cost":0.027,"tool":"opencode"}
+{"ts":"2026-11-10T10:24:14","key":"ST-001","model":"gpt-4o-mini","tokens_in":4300,"tokens_out":500,"cost":0.031,"tool":"opencode"}
+{"ts":"2026-11-10T10:01:04","key":"ST-002","model":"gpt-4o-mini","tokens_in":1800,"tokens_out":350,"cost":0.015,"tool":"opencode"}
+{"ts":"2026-11-10T10:04:42","key":"ST-002","model":"gpt-4o-mini","tokens_in":2800,"tokens_out":390,"cost":0.023,"tool":"opencode"}
+{"ts":"2026-11-10T10:09:25","key":"ST-002","model":"gpt-4o-mini","tokens_in":3200,"tokens_out":360,"cost":0.024,"tool":"opencode"}
+{"ts":"2026-11-10T10:15:44","key":"ST-002","model":"gpt-4o-mini","tokens_in":3600,"tokens_out":420,"cost":0.027,"tool":"opencode"}
+{"ts":"2026-11-10T10:05:13","key":"ST-003","model":"gpt-4o-mini","tokens_in":5200,"tokens_out":900,"cost":0.043,"tool":"opencode"}
+{"ts":"2026-11-10T10:07:05","key":"ST-003","model":"gpt-4o-mini","tokens_in":5600,"tokens_out":300,"cost":0.038,"tool":"opencode"}

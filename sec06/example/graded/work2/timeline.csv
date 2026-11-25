@@ -1,0 +1,6 @@
+ts_utc,host,actor,event,note
+2026-10-05T08:14:40,www,203.0.113.50,GET /login.php,начальный доступ
+2026-10-05T08:15:12,www,203.0.113.50,POST /upload.php,загрузка оболочки
+2026-10-05T08:17:44,www,203.0.113.50,GET /files/x.php?cmd=cat /etc/passwd,чтение файлов
+2026-10-05T09:05:11,www,203.0.113.50,GET /files/x.php?cmd=sh p.sh,закрепление
+2026-10-05T11:14:05,api,203.0.113.50,GET /login.php,действия после закрепления

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "//": "Профиль EXTERNAL: агент работает через шлюз стенда (LiteLLM) или облачный OpenAI-совместимый сервис. Допустим только для материалов, предназначенных для публикации. baseURL и ключ задает преподаватель; ключ — только через переменную окружения GATEWAY_API_KEY, не в файле.",
+  "provider": {
+    "gateway": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Шлюз стенда",
+      "options": {
+        "baseURL": "http://gateway.stand.local/v1",
+        "apiKey": "{env:GATEWAY_API_KEY}"
+      },
+      "models": {
+        "gpt-4o-mini": { "name": "GPT-4o-mini (шлюз)" }
+      }
+    }
+  },
+  "model": "gateway/gpt-4o-mini",
+  "permission": {
+    "edit": "ask",
+    "bash": {
+      "*": "ask",
+      "git log*": "allow",
+      "git show*": "allow",
+      "git diff*": "allow",
+      "git status*": "allow"
+    }
+  }
+}

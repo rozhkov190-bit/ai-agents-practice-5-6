@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Стенд: самопроверка среды",
+      "type": "shell",
+      "command": "bash scripts/check_env.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "ПЗ 4.2: сформировать файл значений",
+      "type": "shell",
+      "command": "python3 ${env:STAND}/sec04/pz42/make_numbers.py --results results/ --mlflow --out paper/numbers.yaml",
+      "options": { "cwd": "${workspaceFolder}/research" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ПЗ 4.2: проверить числа рукописи",
+      "type": "shell",
+      "command": "python3 ${env:STAND}/sec04/pz42/check_numbers.py paper/",
+      "options": { "cwd": "${workspaceFolder}/research" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ПЗ 4.2: проверить ссылки рукописи",
+      "type": "shell",
+      "command": "python3 ${env:STAND}/sec01/refcheck/check_refs.py refs/references.bib --review paper/ --out refs/refcheck/paper",
+      "options": { "cwd": "${workspaceFolder}/research" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ПЗ 4.2: пары утверждение–источник и проверка соответствия",
+      "type": "shell",
+      "command": "python3 ${env:STAND}/sec04/pz42/extract_claims.py paper/ --out review/claims.jsonl && python3 ${env:STAND}/sec04/pz42/check_support.py review/claims.jsonl --profile local --out review/support.md",
+      "options": { "cwd": "${workspaceFolder}/research" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ПЗ 4.3: загрузка архива в Zenodo Sandbox (dry-run)",
+      "type": "shell",
+      "command": "python3 ${env:STAND}/sec04/pz43/zenodo_upload.py --sandbox --tag draft-v2 --metadata .zenodo.json --dry-run",
+      "options": { "cwd": "${workspaceFolder}/research" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ПЗ 6.2: испытание задания R-LOG-2 (A0, 3 запуска)",
+      "type": "shell",
+      "command": "python3 ${env:STAND}/sec05/runner/run_trial.py tasks/rlog2_agent/task.yaml --mode A0 --runs 3 --profile external --out trials/rlog2_agent",
+      "options": { "cwd": "${workspaceFolder}/stand/sec06/example" },
+      "problemMatcher": []
+    }
+  ]
+}

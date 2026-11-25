@@ -1,0 +1,39 @@
+{
+  "name": "ai-research-stand (разделы 4 и 6)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" },
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "containerEnv": {
+    "STAND": "/workspaces/${localWorkspaceFolderBasename}",
+    "LOCAL_MODEL_URL": "http://127.0.0.1:11434/v1",
+    "LOCAL_MODEL_NAME": "qwen2.5:3b-instruct"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "james-yu.latex-workshop",
+        "yzhang.markdown-all-in-one",
+        "redhat.vscode-yaml"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "forwardPorts": [11434],
+  "portsAttributes": {
+    "11434": { "label": "Ollama (локальная модель)", "onAutoForward": "silent" }
+  },
+  "postCreateCommand": "bash .devcontainer/post_create.sh",
+  "postStartCommand": "bash .devcontainer/post_start.sh",
+  "remoteEnv": {
+    "STAND": "/workspaces/${localWorkspaceFolderBasename}",
+    "LOCAL_MODEL_URL": "http://127.0.0.1:11434/v1",
+    "LOCAL_MODEL_NAME": "qwen2.5:3b-instruct"
+  }
+}

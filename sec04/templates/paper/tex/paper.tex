@@ -1,0 +1,46 @@
+% Шаблон рукописи (LaTeX). Числа — только макросами из numbers.tex
+% (формируется make_numbers.py); файл значений вручную не редактируется.
+% Утверждения о других работах — только \cite{ключ} из refs/references.bib.
+\documentclass[12pt]{article}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{xspace}
+\input{numbers.tex} % файл значений — формируется программой
+
+\title{НАЗВАНИЕ РУКОПИСИ}
+\author{И. О. Фамилия}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% Пишется исследователем после готовности текста (150--250 слов).
+\end{abstract}
+
+\textbf{Ключевые слова:} \ldots
+
+\section{Введение}
+% Источники: refs/review.md, refs/references.bib, docs/hypothesis.md.
+
+\section{Методы}
+% Источники: docs/plan.md, docs/spec.md, docs/decisions.md, experiments/,
+% review/reforms.md, src/. Модель описывается по пунктам TRIPOD-LLM.
+
+\section{Результаты}
+% Источники: numbers.tex, results/results.md, results/stats.md,
+% results/contamination.md, results/injection.md.
+
+\section{Обсуждение и ограничения}
+% Пишется исследователем (источники: docs/decisions.md, review/).
+
+\section{Применение инструментов ИИ}
+% Пишется исследователем по образцу (МУ раздела 4, приложение А).
+
+\section{Доступность данных и кода}
+% После резервирования DOI в Zenodo Sandbox.
+
+\bibliographystyle{plain}
+\bibliography{../refs/references.bib}
+\end{document}

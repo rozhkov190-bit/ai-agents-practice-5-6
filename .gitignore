@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+zenodo_archive.zip
+research_demo/refs/fulltext/
